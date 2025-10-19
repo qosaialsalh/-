@@ -1,0 +1,78 @@
+
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="x-ua-compatible" content="ie-edge"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>من نحن</title>
+</head>
+ <body>
+     <nav>
+   
+    <ul class="nav-items">
+      <li><a href="home.html">الرئيسية</a></li>
+      <li><a href="aboutUs.html" class="active">من نحن</a></li>
+      <li><a href="apps.html">التطبيقات</a></li>
+      <li><a href="add_app.html">إضافة تطبيق</a></li>
+    </ul>
+  </nav>
+ <!--add_app-->
+   <section class="add-app">
+    <h2>اضافة تطبيق جديد</h2>
+    <form id="appform" onsubmit="return vaildateForm()">
+        <label for="appName">اسم التطبيق: </label>
+        <input type="text" id="appName" placeholder="كانفا:" required>
+        
+
+        <label for="company"> اسم الشركة المطورة:</label>
+        <input type="text" id="company" placeholder="canva pty ltd" required>
+        
+
+        <label for="url"> الموقع الالكتروني:</label>
+        <input type="url" id="url" placeholder="https://canva.com" required>
+
+
+        <label for="free" >هل التطبيق مجاني؟</label>
+        <select id="free" required>
+            <option value="">اختيار...</option>
+            <option value="مجاني">مجاني </option>
+            <option value="مدفوع">مدفوع</option>
+            <option value="مجانس جزئيا">مجاني جزئيا</option>
+       </select>
+       
+       <label for="field">مجال الاستخدام:</label>
+    <select id="field" required>
+      <option value="">اختاري المجال...</option>
+      <option value="Robotics">Robotics</option>
+      <option value="Education">Education</option>
+      <option value="E-Commerce">E-Commerce</option>
+      <option value="Healthcare">Healthcare</option>
+      <option value="Design">Design</option>
+    </select>
+       <label for="desc">شرح مختصر:</label>
+    <textarea id="desc" placeholder="اكتبي شرحاً بسيطاً عن التطبيق..." required></textarea>
+
+    <button type="submit">إرسال</button>
+  </form>
+
+  <p class="success-message" id="successMsg">✅ تم إرسال البيانات بنجاح!</p>
+
+
+    
+   </section>
+
+<script src="myFunction.js"></script>
+ </body>
+</html>

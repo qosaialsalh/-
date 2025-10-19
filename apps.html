@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>التطبيقات</title>
+</head>
+<body>
+  
+    
+  <nav>
+    <ul class="nav-items">
+      <li><a href="home.html">الرئيسية</a></li>
+      <li><a href="aboutUs.html">من نحن</a></li>
+      <li><a href="apps.html" class="active">التطبيقات</a></li>
+      <li><a href="add_app.html">إضافة تطبيق</a></li>
+    </ul>
+  </nav>
+
+  <section class="apps">
+    <div class="apps-1">
+      <h2>جدول التطبيقات</h2>
+
+      <table>
+        <tr>
+          <th>اختيار</th>
+          <th>مجاني / غير مجاني</th>
+          <th>مجال الاستخدام</th>
+          <th>اسم الشركة المطورة</th>
+          <th>اسم التطبيق</th>
+          <th>إظهار التفاصيل</th>
+        </tr>
+
+        <!-- Canva -->
+        <tr>
+          <td><input type="radio" name="app"></td>
+          <td>مجاني</td>
+          <td>التصميم الجرافيكي</td>
+          <td>Canva Pty Ltd</td>
+          <td>Canva</td>
+          <td><input type="checkbox" onclick="toggleDetails('canvaDetails', this)"></td>
+        </tr>
+        <tr id="canvaDetails" class="details">
+          <td colspan="6">
+            <strong>عنوان الموقع الإلكتروني:</strong> 
+            <a href="https://www.canva.com" target="_blank">www.canva.com</a><br>
+            <strong>شرح مختصر:</strong> أداة تصميم سهلة لإنشاء تصاميم احترافية بدون خبرة مسبقة.<br>
+            <div class="MEDIA">
+                <div class="MEDIA-ITEM">
+                <strong> صورة:</strong>
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR0Vc94RC5Uufllrulz7Ud18jbX8gEmmezoQ&s" width="80">
+                </div>
+                <div class="MEDIA-ITEM">
+                    <strong>فيديو:</strong><br>
+                    <iframe width="200" height="113" src="https://www.youtube.com/embed/Nl2gLi1MD04" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+          </td>
+        </tr>
+        <!-- ChatGPT -->
+        <tr>
+          <td><input type="radio" name="app"></td>
+          <td>مجاني جزئياً</td>
+          <td>الذكاء الاصطناعي</td>
+          <td>OpenAI</td>
+          <td>ChatGPT</td>
+          <td><input type="checkbox" onclick="toggleDetails('chatgptDetails', this)"></td>
+        </tr>
+        <tr id="chatgptDetails" class="details">
+          <td colspan="6">
+            <strong>عنوان الموقع الإلكتروني:</strong> 
+            <a href="https://chat.openai.com" target="_blank">chat.openai.com</a><br>
+            <strong>شرح مختصر:</strong> روبوت محادثة يعتمد على الذكاء الاصطناعي يساعد المستخدمين في الكتابة والتفكير والإجابة.<br>
+            <div class="MEDIA">
+              <div class="MEDIA-ITEM">
+                <strong>صورة:</strong><br>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="80">
+              </div>
+              <div class="MEDIA-ITEM">
+                <strong>فيديو:</strong><br>
+                 <iframe width="200" height="113" src="https://youtube.com/shorts/Zagpt1JHLUI?si=cyOusRm0Hd_C7blf" frameborder="0" allowfullscreen></iframe>
+              </div>
+            </div>
+          </td>
+        </tr>
+         <!-- pictory-->
+        <tr>
+            <td><input type="radio" name="app"></td>
+            <td>مدفوع</td>
+            <td>تحويل النص الى فيديو</td>
+            <td>  pictory inc</td>
+            <td>pictory</td>
+            <td><input type="checkbox" onclick="toggleDetails('pictorydetails', this)"></td>
+        </tr>
+        <tr id="pictorydetails"class="details">
+            <td colspan="6">
+                <strong>عنوان الموقع الإلكتروني:</strong> 
+                <a href="https://pictory.ai/" target="_blank">www.pictory.ai</a></br>
+                <strong>شرح مختصر:</strong> 
+                يحول المقالات والنصوص الطويلة الى فيديوهات قصيرة تلقائيا<br>
+                   <DIV class="MEDIA">
+                   <DIV class="MEDIA-ITEM">
+                      <strong>صورة:</strong><br>
+                      <img src="https://customer-wtn437ryaa2ata4r.cloudflarestream.com/ca2ecb2c5e5bb5c574c823d9153c7c04/thumbnails/thumbnail.jpg?time=&height=600" width="80">
+                   </DIV>
+                <div class="MEDIA-ITEM">
+                <strong>فيديو:</strong><br>
+               <iframe width="200" height="113" src="https://www.youtube.com/embed/-1O63xW2Das?si=W8E87kQZ5jzii4yW" frameborder="0" allowfullscreen></iframe>
+              </div>
+            </div>
+                
+            </td>
+        </tr>
+
+        <!-- MidJourney -->
+        <tr>
+          <td><input type="radio" name="app"></td>
+          <td>مدفوع</td>
+          <td>تصميم صور فنية واقعية</td>
+          <td>MidJourney Inc</td>
+          <td>MidJourney</td>
+          <td><input type="checkbox" onclick="toggleDetails('midjourneyDetails', this)"></td>
+        </tr>
+        <tr id="midjourneyDetails" class="details">
+          <td colspan="6">
+            <strong>عنوان الموقع الإلكتروني:</strong> 
+            <a href="https://www.midjourney.com/home" target="_blank">www.midjourney.com</a><br>
+            <strong>شرح مختصر:</strong> يولد صورا عالية الدقة عبر وصف نصي باستخدام الذكاء الاصطناعي<br>
+            <div class="MEDIA">
+              <div class="MEDIA-ITEM">
+                <strong>صورة:</strong><br>
+                <img src="https://assets.eweek.com/uploads/2024/09/ew_20240925-midjourney-review.png?w=1024" width="80">
+              </div>
+              <div class="MEDIA-ITEM">
+                <strong>فيديو:</strong><br>
+                <iframe width="200" height="113" src="https://www.youtube.com/embed/zf4z8A-OWBY?si=g0mmc2Z4dV55907K" frameborder="0" allowfullscreen></iframe>
+              </div>
+            </div>
+          </td>
+        </tr>
+        
+         <!-- deepL-->
+        <tr>
+            <td><input type="radio" name="app"></td>
+            <td>مجاني</td>
+            <td> ترجمة ذكية</td>
+            <td> deebL GmbH</td>
+            <td>DeebL</td>
+            <td><input type="checkbox" onclick="toggleDetails('deepldetails',this)"></td>
+        </tr>
+        <tr id="deepldetails" class="details">
+            <td colspan="6">
+                <strong>عنوان الموقع الإلكتروني:</strong> 
+                <a href="https://www.deepl.com/en/translator" target="_blank">www.deepl.com</a></br>
+                <strong>شرح مختصر:</strong> 
+                يقدم ترجمات دقيقة بجودة عالية باستخدام الذكاء الاصطناعي<br>
+
+                  <dIV class="MEDIA">
+                   <dIV class="MEDIA-ITEM">
+                      <strong>صورة:</strong><br>
+                      <img src="https://www.magnolia-cms.com/dam/jcr:1782b612-0f82-4162-b006-5d2326e6188d/DeepL_logo_square.png" width="80">
+                 </div>
+               <div class="MEDIA-ITEM">
+                <strong>فيديو:</strong><br>
+                <iframe width="200" height="113" src="https://www.youtube.com/embed/yxu2RQy2i-c?si=sHSAPE6ovKNlmGYy" frameborder="0" allowfullscreen></iframe>
+              </div>
+            </div>
+                 
+            </td>
+        </tr>
+
+      </table>
+
+      
+      <a href="add_app.html">
+        <button>متابعة</button>
+
+    </div>
+  </section>
+
+  <script>
+    function toggleDetails(id, checkbox) {
+      const detailsRow = document.getElementById(id);
+      detailsRow.style.display = checkbox.checked ? "table-row" : "none";
+    }
+  </script>
+
+  <script src="myFunction.js"></script>
+</body>
+</html>
